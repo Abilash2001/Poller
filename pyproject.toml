@@ -1,0 +1,12 @@
+[project]
+name = "poller"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "aiohttp>=3.13.5",
+    "apscheduler>=3.11.2",
+    "asyncpg>=0.31.0",
+    "slimeweb>=0.2.6",
+]
